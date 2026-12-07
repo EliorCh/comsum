@@ -363,8 +363,8 @@ body:not(.nav-hidden) .menu-toggle:hover { background: rgba(255,255,255,.24); }
     <div class="box-head"><span class="icon">📐</span><bdi dir="ltr">RTT</bdi> ו-<bdi dir="ltr">RDT</bdi></div>
     <div class="box-body">
       <ul>
-        <li><strong>EstimatedRTT:</strong> <span class="term">(1 − α) · EstimatedRTT + α · SampleRTT</span>. טיפוסי: <span class="term">α = 0.125</span></li>
-        <li><strong>DevRTT:</strong> <span class="term">(1 − β) · DevRTT + β · |SampleRTT − EstimatedRTT|</span>. טיפוסי: <span class="term">β = 0.25</span></li>
+        <li><strong>EstimatedRTT:</strong> <span class="term">(1 − α) · EstimatedRTT + α · SampleRTT</span>. טיפוסי: \(\alpha = 0.125\)</li>
+        <li><strong>DevRTT:</strong> <span class="term">(1 − β) · DevRTT + β · |SampleRTT − EstimatedRTT|</span>. טיפוסי: \(\beta = 0.25\)</li>
         <li><strong>TimeoutInterval:</strong> <span class="term">EstimatedRTT + 4 · DevRTT</span></li>
       </ul>
     </div>
